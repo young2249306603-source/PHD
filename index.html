@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>李承洋 ─ 個人介紹</title>
+  <meta name="description" content="李承洋的個人介紹頁面，包含技能、經歷與聯絡資訊。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Floating Nav ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">李承洋</span>
+      <ul class="nav-links">
+        <li><a href="#hero">首頁</a></li>
+        <li><a href="#about">關於我</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#experience">經歷</a></li>
+        <li><a href="#contact">聯絡</a></li>
+      </ul>
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">聯絡我</button>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">👋 歡迎來到我的個人頁面</div>
+      <h1 class="hero-name">
+        <span class="name-cn">李承洋</span>
+        <span class="name-en">Cheng-Yang Li</span>
+      </h1>
+      <p class="hero-title">全端工程師 · UI/UX 設計師 · 創新思考者</p>
+      <p class="hero-tagline">以程式碼構築夢想，用設計賦予溫度</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">認識我</button>
+        <button class="btn-ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">下載履歷</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="5">0</span>+
+          <span class="stat-label">年經驗</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="40">0</span>+
+          <span class="stat-label">完成專案</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="15">0</span>+
+          <span class="stat-label">合作客戶</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-avatar-wrap">
+      <div class="avatar-ring ring-1"></div>
+      <div class="avatar-ring ring-2"></div>
+      <div class="avatar-ring ring-3"></div>
+      <div class="avatar-circle">
+        <span class="avatar-initials">李</span>
+      </div>
+      <div class="floating-card card-1">
+        <span class="card-icon">⚡</span>
+        <span>React / Vue</span>
+      </div>
+      <div class="floating-card card-2">
+        <span class="card-icon">🎨</span>
+        <span>UI Design</span>
+      </div>
+      <div class="floating-card card-3">
+        <span class="card-icon">🚀</span>
+        <span>Node.js</span>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>向下捲動</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ── About ── -->
+  <section id="about">
+    <div class="section-container">
+      <div class="section-label">關於我</div>
+      <h2 class="section-title">熱愛技術，擁抱創新</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>嗨，我是<strong>李承洋</strong>，一名熱情的全端工程師與 UI/UX 設計師。我相信優秀的產品來自於技術與美感的完美融合。</p>
+          <p>我擅長將複雜的問題轉化為簡潔、直覺的使用者體驗，同時確保底層架構的穩健與高效。每一個專案對我來說都是一次創新的機會。</p>
+          <p>業餘時間喜歡閱讀技術文章、嘗試新框架，以及與朋友一起打籃球⛹️</p>
+          <div class="about-tags">
+            <span class="tag">🧑‍💻 開源貢獻者</span>
+            <span class="tag">📚 終身學習者</span>
+            <span class="tag">🎯 目標導向</span>
+            <span class="tag">🤝 團隊合作</span>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="info-card">
+            <div class="info-icon">🎓</div>
+            <div>
+              <div class="info-title">學歷</div>
+              <div class="info-desc">國立台灣大學<br/>資訊工程學系</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📍</div>
+            <div>
+              <div class="info-title">所在地</div>
+              <div class="info-desc">台灣・台北市</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🌐</div>
+            <div>
+              <div class="info-title">語言</div>
+              <div class="info-desc">中文・英文・日文</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">💼</div>
+            <div>
+              <div class="info-title">工作狀態</div>
+              <div class="info-desc">
+                <span class="status-dot"></span>開放機會洽談
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Skills ── -->
+  <section id="skills">
+    <div class="section-container">
+      <div class="section-label">技能專長</div>
+      <h2 class="section-title">我的技術棧</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-delay="0">
+          <div class="skill-header">
+            <span class="skill-icon">🖥️</span>
+            <h3>前端開發</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><span>React</span><div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div></div>
+            <div class="skill-item"><span>Vue.js</span><div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div></div>
+            <div class="skill-item"><span>TypeScript</span><div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div></div>
+            <div class="skill-item"><span>CSS / SASS</span><div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="100">
+          <div class="skill-header">
+            <span class="skill-icon">⚙️</span>
+            <h3>後端開發</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><span>Node.js</span><div class="skill-bar"><div class="skill-fill" style="--w:87%"></div></div></div>
+            <div class="skill-item"><span>Python</span><div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div></div>
+            <div class="skill-item"><span>PostgreSQL</span><div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div></div>
+            <div class="skill-item"><span>MongoDB</span><div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="200">
+          <div class="skill-header">
+            <span class="skill-icon">🎨</span>
+            <h3>設計工具</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><span>Figma</span><div class="skill-bar"><div class="skill-fill" style="--w:93%"></div></div></div>
+            <div class="skill-item"><span>Adobe XD</span><div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div></div>
+            <div class="skill-item"><span>Illustrator</span><div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div></div>
+            <div class="skill-item"><span>After Effects</span><div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="300">
+          <div class="skill-header">
+            <span class="skill-icon">☁️</span>
+            <h3>雲端 & DevOps</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><span>AWS</span><div class="skill-bar"><div class="skill-fill" style="--w:76%"></div></div></div>
+            <div class="skill-item"><span>Docker</span><div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div></div>
+            <div class="skill-item"><span>GitHub Actions</span><div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div></div>
+            <div class="skill-item"><span>Linux</span><div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Experience ── -->
+  <section id="experience">
+    <div class="section-container">
+      <div class="section-label">工作經歷</div>
+      <h2 class="section-title">職涯發展歷程</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-period">2023 — 至今</span>
+              <span class="timeline-badge current">現職</span>
+            </div>
+            <h3 class="timeline-role">資深全端工程師</h3>
+            <div class="timeline-company">🏢 科技新創公司・台北</div>
+            <p class="timeline-desc">負責公司核心 SaaS 平台的架構設計與開發，帶領 5 人工程團隊，推動敏捷開發流程，將產品部署週期縮短 60%。</p>
+            <div class="timeline-tags">
+              <span>React</span><span>Node.js</span><span>AWS</span><span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-period">2021 — 2023</span>
+            </div>
+            <h3 class="timeline-role">前端工程師 & UI 設計師</h3>
+            <div class="timeline-company">🏢 數位行銷公司・台北</div>
+            <p class="timeline-desc">主導多個電商平台前端重構專案，引入設計系統提升團隊協作效率，使用者留存率提升 35%，頁面載入速度提升 50%。</p>
+            <div class="timeline-tags">
+              <span>Vue.js</span><span>Figma</span><span>SASS</span><span>Webpack</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-period">2019 — 2021</span>
+            </div>
+            <h3 class="timeline-role">軟體工程師（實習 → 正職）</h3>
+            <div class="timeline-company">🏢 外商軟體公司・台北</div>
+            <p class="timeline-desc">從實習生晉升為正職工程師，參與開發 B2B 企業管理系統，負責 API 設計與資料庫優化，服務超過 200 家企業客戶。</p>
+            <div class="timeline-tags">
+              <span>Python</span><span>Django</span><span>MySQL</span><span>REST API</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ── -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="contact-wrap">
+        <div class="contact-left">
+          <div class="section-label">聯絡我</div>
+          <h2 class="section-title">開始一段合作🤝</h2>
+          <p class="contact-desc">無論是專案合作、工作機會或只是想聊聊技術，都歡迎隨時與我聯繫！</p>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:chengyang@example.com" id="email-link">
+              <div class="contact-link-icon">📧</div>
+              <div>
+                <div class="contact-link-label">Email</div>
+                <div class="contact-link-val">chengyang@example.com</div>
+              </div>
+            </a>
+            <a class="contact-link" href="#" id="github-link">
+              <div class="contact-link-icon">💻</div>
+              <div>
+                <div class="contact-link-label">GitHub</div>
+                <div class="contact-link-val">github.com/chengyang-li</div>
+              </div>
+            </a>
+            <a class="contact-link" href="#" id="linkedin-link">
+              <div class="contact-link-icon">🔗</div>
+              <div>
+                <div class="contact-link-label">LinkedIn</div>
+                <div class="contact-link-val">linkedin.com/in/chengyang</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">您的名字</label>
+            <input id="name" type="text" placeholder="王小明" required />
+          </div>
+          <div class="form-group">
+            <label for="email">電子信箱</label>
+            <input id="email" type="email" placeholder="example@mail.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">主題</label>
+            <input id="subject" type="text" placeholder="專案合作洽談" />
+          </div>
+          <div class="form-group">
+            <label for="message">訊息內容</label>
+            <textarea id="message" rows="4" placeholder="請輸入您的訊息..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit" id="submit-btn">送出訊息 ✉️</button>
+          <div class="form-success" id="form-success">✅ 訊息已送出！感謝您的聯繫，我會盡快回覆。</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">李承洋</span>
+      <p>© 2024 李承洋 · Cheng-Yang Li · 以熱情打造每一行程式碼 ❤️</p>
+      <div class="footer-links">
+        <a href="#hero">回頂部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
